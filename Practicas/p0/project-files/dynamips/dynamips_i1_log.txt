@@ -1,0 +1,64 @@
+Sep 11 11:41:07.687 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Sep 11 11:41:07.689 HYPERVISOR: Started on IP = localhost, TCP port = 54746.
+Sep 11 11:41:07.940 HYPERVISOR: exec_cmd: hypervisor version 
+Sep 11 11:41:07.941 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Areli Guevara\OneDrive\Documentos\Escuela\Administracion de Servicios en Red\Practicas\p0\project-files\dynamips 
+Sep 11 11:41:07.943 GENERAL: working_dir=C:\Users\Areli Guevara\OneDrive\Documentos\Escuela\Administracion de Servicios en Red\Practicas\p0\project-files\dynamips
+Sep 11 11:41:07.943 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Areli Guevara\OneDrive\Documentos\Escuela\Administracion de Servicios en Red\Practicas\p0\project-files\dynamips\af5a52e1-2c85-4319-8353-7333fdf09baa 
+Sep 11 11:41:07.943 GENERAL: working_dir=C:\Users\Areli Guevara\OneDrive\Documentos\Escuela\Administracion de Servicios en Red\Practicas\p0\project-files\dynamips\af5a52e1-2c85-4319-8353-7333fdf09baa
+Sep 11 11:41:07.943 HYPERVISOR: exec_cmd: vm create R1 1 c7200 
+Sep 11 11:41:07.945 VM: VM R1 created.
+Sep 11 11:41:07.946 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5000 
+Sep 11 11:41:07.946 HYPERVISOR: exec_cmd: c7200 get_mac_addr R1 
+Sep 11 11:41:07.946 HYPERVISOR: exec_cmd: vm get_status R1 
+Sep 11 11:41:07.946 HYPERVISOR: exec_cmd: vm slot_add_binding R1 0 0 C7200-IO-FE 
+Sep 11 11:41:07.946 HYPERVISOR: exec_cmd: vm set_disk0 R1 0 
+Sep 11 11:41:07.948 HYPERVISOR: exec_cmd: vm set_exec_area R1 64 
+Sep 11 11:41:07.948 HYPERVISOR: exec_cmd: vm get_status R1 
+Sep 11 11:41:07.948 HYPERVISOR: exec_cmd: vm set_idle_pc R1 0x608927c0 
+Sep 11 11:41:07.951 HYPERVISOR: exec_cmd: vm set_ios R1 C:/Users/Areli Guevara/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.image 
+Sep 11 11:41:07.953 HYPERVISOR: exec_cmd: c7200 set_mac_addr R1 ca01.1108.0000 
+Sep 11 11:41:07.953 HYPERVISOR: exec_cmd: vm set_nvram R1 512 
+Sep 11 11:41:07.953 HYPERVISOR: exec_cmd: vm set_ram R1 512 
+Sep 11 11:41:07.955 HYPERVISOR: exec_cmd: vm get_status R1 
+Sep 11 11:41:07.955 HYPERVISOR: exec_cmd: vm slot_remove_binding R1 0 0 
+Sep 11 11:41:07.956 HYPERVISOR: exec_cmd: vm get_status R1 
+Sep 11 11:41:07.956 HYPERVISOR: exec_cmd: vm slot_add_binding R1 0 0 C7200-IO-GE-E 
+Sep 11 11:41:07.957 HYPERVISOR: exec_cmd: vm get_status R1 
+Sep 11 11:41:07.957 HYPERVISOR: exec_cmd: vm slot_add_binding R1 1 0 PA-A1 
+Sep 11 11:41:07.959 HYPERVISOR: exec_cmd: vm get_status R1 
+Sep 11 11:41:07.959 HYPERVISOR: exec_cmd: vm slot_add_binding R1 2 0 PA-FE-TX 
+Sep 11 11:41:07.959 HYPERVISOR: exec_cmd: vm get_status R1 
+Sep 11 11:41:07.959 HYPERVISOR: exec_cmd: vm slot_add_binding R1 3 0 PA-8T 
+Sep 11 11:41:07.962 HYPERVISOR: exec_cmd: vm get_status R1 
+Sep 11 11:41:07.962 HYPERVISOR: exec_cmd: vm slot_add_binding R1 4 0 PA-4E 
+Sep 11 11:41:07.962 HYPERVISOR: exec_cmd: vm get_status R1 
+Sep 11 11:41:07.963 HYPERVISOR: exec_cmd: vm slot_add_binding R1 5 0 PA-4T+ 
+Sep 11 11:41:07.963 HYPERVISOR: exec_cmd: vm get_status R1 
+Sep 11 11:41:07.964 HYPERVISOR: exec_cmd: vm slot_add_binding R1 6 0 PA-2FE-TX 
+Sep 11 11:41:08.038 HYPERVISOR: exec_cmd: nio create_udp udp-f4f3c419-8a9d-490b-8377-dbea1b42e2f2 10002 127.0.0.1 10003 
+Sep 11 11:41:08.465 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 2 0 udp-f4f3c419-8a9d-490b-8377-dbea1b42e2f2 
+Sep 11 11:41:08.467 HYPERVISOR: exec_cmd: vm get_status R1 
+Sep 11 11:41:15.465 HYPERVISOR: exec_cmd: vm create Ghost 0 c7200 
+Sep 11 11:41:15.467 VM: VM Ghost created.
+Sep 11 11:41:15.508 HYPERVISOR: exec_cmd: vm set_ios Ghost C:/Users/Areli Guevara/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.image 
+Sep 11 11:41:15.509 HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+Sep 11 11:41:15.510 HYPERVISOR: exec_cmd: vm set_ghost_file Ghost C:\Users\Areli Guevara\OneDrive\Documentos\Escuela\Administracion de Servicios en Red\Practicas\p0\project-files\dynamips\c7200-a3jk9s-mz.124-25g.image-512.ghost 
+Sep 11 11:41:15.511 HYPERVISOR: exec_cmd: vm set_ram Ghost 512 
+Sep 11 11:41:15.511 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Sep 11 11:41:15.512 HYPERVISOR: exec_cmd: vm set_config Ghost configs\i0_startup-config.cfg 
+Sep 11 11:41:15.512 HYPERVISOR: exec_cmd: vm start Ghost 
+Sep 11 11:41:15.851 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Sep 11 11:41:15.851 HYPERVISOR: exec_cmd: vm stop Ghost 
+Sep 11 11:41:15.983 VM: VM Ghost shutdown.
+Sep 11 11:41:15.987 HYPERVISOR: exec_cmd: vm extract_config Ghost 
+Sep 11 11:41:15.990 HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+Sep 11 11:41:15.990 VM: VM Ghost destroyed.
+Sep 11 11:41:16.015 HYPERVISOR: exec_cmd: vm set_ghost_status R1 2 
+Sep 11 11:41:16.015 HYPERVISOR: exec_cmd: vm set_ghost_file R1 C:\Users\Areli Guevara\OneDrive\Documentos\Escuela\Administracion de Servicios en Red\Practicas\p0\project-files\dynamips\c7200-a3jk9s-mz.124-25g.image-512.ghost 
+Sep 11 11:41:16.015 HYPERVISOR: exec_cmd: vm get_status R1 
+Sep 11 11:41:16.015 HYPERVISOR: exec_cmd: vm set_config R1 configs\i1_startup-config.cfg 
+Sep 11 11:41:16.015 HYPERVISOR: exec_cmd: vm start R1 
+Sep 11 11:50:32.009 HYPERVISOR: Stopped.
+Sep 11 11:50:32.098 VM: VM R1 shutdown.
+Sep 11 11:50:32.098 VM: VM R1 destroyed.
+Sep 11 11:50:32.098 GENERAL: reset done.

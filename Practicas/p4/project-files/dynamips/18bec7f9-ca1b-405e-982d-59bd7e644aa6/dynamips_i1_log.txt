@@ -1,0 +1,46 @@
+Oct 12 15:47:28.319 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Oct 12 15:47:28.321 HYPERVISOR: Started on IP = localhost, TCP port = 52301.
+Oct 12 15:47:28.544 HYPERVISOR: exec_cmd: hypervisor version 
+Oct 12 15:47:28.545 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\Practicas\p4\project-files\dynamips 
+Oct 12 15:47:28.546 GENERAL: working_dir=C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\Practicas\p4\project-files\dynamips
+Oct 12 15:47:28.547 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\Practicas\p4\project-files\dynamips\18bec7f9-ca1b-405e-982d-59bd7e644aa6 
+Oct 12 15:47:28.547 GENERAL: working_dir=C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\Practicas\p4\project-files\dynamips\18bec7f9-ca1b-405e-982d-59bd7e644aa6
+Oct 12 15:47:28.548 HYPERVISOR: exec_cmd: vm create R1 1 c7200 
+Oct 12 15:47:28.549 VM: VM R1 created.
+Oct 12 15:47:28.551 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5000 
+Oct 12 15:47:28.551 HYPERVISOR: exec_cmd: c7200 get_mac_addr R1 
+Oct 12 15:47:28.552 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 12 15:47:28.552 HYPERVISOR: exec_cmd: vm slot_add_binding R1 0 0 C7200-IO-FE 
+Oct 12 15:47:28.552 HYPERVISOR: exec_cmd: vm set_disk0 R1 0 
+Oct 12 15:47:28.553 HYPERVISOR: exec_cmd: vm set_exec_area R1 64 
+Oct 12 15:47:28.554 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 12 15:47:28.555 HYPERVISOR: exec_cmd: vm set_idle_pc R1 0x608927c0 
+Oct 12 15:47:28.556 HYPERVISOR: exec_cmd: vm set_ios R1 C:/Users/Areli Guevara/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.image 
+Oct 12 15:47:28.557 HYPERVISOR: exec_cmd: c7200 set_mac_addr R1 ca01.4554.0000 
+Oct 12 15:47:28.558 HYPERVISOR: exec_cmd: vm set_nvram R1 512 
+Oct 12 15:47:28.559 HYPERVISOR: exec_cmd: vm set_ram R1 512 
+Oct 12 15:47:28.560 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 12 15:47:28.562 HYPERVISOR: exec_cmd: vm slot_remove_binding R1 0 0 
+Oct 12 15:47:28.563 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 12 15:47:28.563 HYPERVISOR: exec_cmd: vm slot_add_binding R1 0 0 C7200-IO-GE-E 
+Oct 12 15:47:28.564 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 12 15:47:28.565 HYPERVISOR: exec_cmd: vm slot_add_binding R1 1 0 PA-GE 
+Oct 12 15:47:28.566 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 12 15:47:28.566 HYPERVISOR: exec_cmd: vm slot_add_binding R1 2 0 PA-GE 
+Oct 12 15:47:28.567 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 12 15:47:28.567 HYPERVISOR: exec_cmd: vm slot_add_binding R1 3 0 PA-GE 
+Oct 12 15:47:28.569 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 12 15:47:28.569 HYPERVISOR: exec_cmd: vm slot_add_binding R1 4 0 PA-GE 
+Oct 12 15:47:28.570 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 12 15:47:28.570 HYPERVISOR: exec_cmd: vm slot_add_binding R1 5 0 PA-GE 
+Oct 12 15:47:28.571 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 12 15:47:28.571 HYPERVISOR: exec_cmd: vm slot_add_binding R1 6 0 PA-8E 
+Oct 12 15:47:37.305 HYPERVISOR: exec_cmd: nio create_udp udp-d37a7d85-aa9e-475c-a78b-385cfdb33685 10004 127.0.0.1 10005 
+Oct 12 15:47:37.619 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 1 0 udp-d37a7d85-aa9e-475c-a78b-385cfdb33685 
+Oct 12 15:47:37.621 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 12 15:47:37.772 HYPERVISOR: exec_cmd: nio create_udp udp-fda2eb58-c5f4-43ad-bdf1-1ff39df39d6f 10008 127.0.0.1 10009 
+Oct 12 15:47:37.783 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 2 0 udp-fda2eb58-c5f4-43ad-bdf1-1ff39df39d6f 
+Oct 12 15:47:37.784 HYPERVISOR: exec_cmd: vm get_status R1 
+Oct 12 15:47:38.132 HYPERVISOR: exec_cmd: nio create_udp udp-ea7f7e48-8532-4c54-b6ac-d52ea266a650 10014 127.0.0.1 10015 
+Oct 12 15:47:38.149 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 0 udp-ea7f7e48-8532-4c54-b6ac-d52ea266a650 
+Oct 12 15:47:38.150 HYPERVISOR: exec_cmd: vm get_status R1 

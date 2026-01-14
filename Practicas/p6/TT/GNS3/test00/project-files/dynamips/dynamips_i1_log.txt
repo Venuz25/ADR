@@ -1,0 +1,22 @@
+Nov 24 21:55:15.560 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Nov 24 21:55:15.561 HYPERVISOR: Started on IP = localhost, TCP port = 52693.
+Nov 24 21:55:15.826 HYPERVISOR: exec_cmd: hypervisor version 
+Nov 24 21:55:15.826 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\TT\GNS3\test00\project-files\dynamips 
+Nov 24 21:55:15.827 GENERAL: working_dir=C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\TT\GNS3\test00\project-files\dynamips
+Nov 24 21:55:15.828 HYPERVISOR: exec_cmd: nio_bridge create Hub1 
+Nov 24 22:00:06.315 HYPERVISOR: exec_cmd: nio create_udp udp-0181eea1-32ca-4366-b1a7-295746d8161d 10000 192.168.56.102 20000 
+Nov 24 22:00:06.316 HYPERVISOR: exec_cmd: nio_bridge add_nio Hub1 udp-0181eea1-32ca-4366-b1a7-295746d8161d 
+Nov 24 22:00:08.220 HYPERVISOR: exec_cmd: nio create_udp udp-d184db27-ba58-4aab-b38a-c1b0b9fd3fb6 10001 192.168.56.102 20001 
+Nov 24 22:00:08.220 HYPERVISOR: exec_cmd: nio_bridge add_nio Hub1 udp-d184db27-ba58-4aab-b38a-c1b0b9fd3fb6 
+Nov 24 22:06:58.332 HYPERVISOR: exec_cmd: nio create_udp udp-f2748d71-0e66-4ab3-9c9f-df553ef6f3e3 10002 192.168.56.102 20002 
+Nov 24 22:06:58.333 HYPERVISOR: exec_cmd: nio_bridge add_nio Hub1 udp-f2748d71-0e66-4ab3-9c9f-df553ef6f3e3 
+Nov 24 22:20:00.686 HYPERVISOR: exec_cmd: nio_bridge remove_nio Hub1 udp-0181eea1-32ca-4366-b1a7-295746d8161d 
+Nov 24 22:20:00.698 HYPERVISOR: exec_cmd: nio delete udp-0181eea1-32ca-4366-b1a7-295746d8161d 
+Nov 24 22:20:00.752 HYPERVISOR: exec_cmd: nio_bridge remove_nio Hub1 udp-d184db27-ba58-4aab-b38a-c1b0b9fd3fb6 
+Nov 24 22:20:00.759 HYPERVISOR: exec_cmd: nio delete udp-d184db27-ba58-4aab-b38a-c1b0b9fd3fb6 
+Nov 24 22:20:00.802 HYPERVISOR: exec_cmd: nio_bridge remove_nio Hub1 udp-f2748d71-0e66-4ab3-9c9f-df553ef6f3e3 
+Nov 24 22:20:00.821 HYPERVISOR: exec_cmd: nio delete udp-f2748d71-0e66-4ab3-9c9f-df553ef6f3e3 
+Nov 24 22:20:00.879 HYPERVISOR: exec_cmd: nio_bridge delete Hub1 
+Nov 24 22:20:00.880 HYPERVISOR: exec_cmd: hypervisor stop 
+Nov 24 22:20:00.934 HYPERVISOR: Stopped.
+Nov 24 22:20:00.934 GENERAL: reset done.

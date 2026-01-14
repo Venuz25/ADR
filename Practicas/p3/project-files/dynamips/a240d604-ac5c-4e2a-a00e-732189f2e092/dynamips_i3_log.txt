@@ -1,0 +1,46 @@
+Sep 30 08:29:24.095 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Sep 30 08:29:24.096 HYPERVISOR: Started on IP = localhost, TCP port = 53038.
+Sep 30 08:29:24.561 HYPERVISOR: exec_cmd: hypervisor version 
+Sep 30 08:29:24.562 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\enrutamientoDinamico\project-files\dynamips 
+Sep 30 08:29:24.562 GENERAL: working_dir=C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\enrutamientoDinamico\project-files\dynamips
+Sep 30 08:29:24.563 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\enrutamientoDinamico\project-files\dynamips\a240d604-ac5c-4e2a-a00e-732189f2e092 
+Sep 30 08:29:24.564 GENERAL: working_dir=C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\enrutamientoDinamico\project-files\dynamips\a240d604-ac5c-4e2a-a00e-732189f2e092
+Sep 30 08:29:24.564 HYPERVISOR: exec_cmd: vm create RC 3 c7200 
+Sep 30 08:29:24.568 VM: VM RC created.
+Sep 30 08:29:24.570 HYPERVISOR: exec_cmd: vm set_con_tcp_port RC 5002 
+Sep 30 08:29:24.571 HYPERVISOR: exec_cmd: c7200 get_mac_addr RC 
+Sep 30 08:29:24.571 HYPERVISOR: exec_cmd: vm get_status RC 
+Sep 30 08:29:24.571 HYPERVISOR: exec_cmd: vm slot_add_binding RC 0 0 C7200-IO-FE 
+Sep 30 08:29:24.572 HYPERVISOR: exec_cmd: vm set_disk0 RC 0 
+Sep 30 08:29:24.573 HYPERVISOR: exec_cmd: vm set_exec_area RC 64 
+Sep 30 08:29:24.577 HYPERVISOR: exec_cmd: vm set_ios RC C:/Users/Areli Guevara/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.image 
+Sep 30 08:29:24.579 HYPERVISOR: exec_cmd: c7200 set_mac_addr RC ca03.1328.0000 
+Sep 30 08:29:24.580 HYPERVISOR: exec_cmd: vm set_nvram RC 512 
+Sep 30 08:29:24.580 HYPERVISOR: exec_cmd: vm set_ram RC 512 
+Sep 30 08:29:24.581 HYPERVISOR: exec_cmd: vm get_status RC 
+Sep 30 08:29:24.581 HYPERVISOR: exec_cmd: vm slot_add_binding RC 1 0 PA-2FE-TX 
+Sep 30 08:29:24.582 HYPERVISOR: exec_cmd: vm get_status RC 
+Sep 30 08:29:24.582 HYPERVISOR: exec_cmd: vm slot_add_binding RC 2 0 PA-2FE-TX 
+Sep 30 08:35:37.591 HYPERVISOR: exec_cmd: nio create_udp udp-4fe70214-70e8-471a-a852-e914f03ab3c5 10010 127.0.0.1 10011 
+Sep 30 08:35:37.852 HYPERVISOR: exec_cmd: vm slot_add_nio_binding RC 1 0 udp-4fe70214-70e8-471a-a852-e914f03ab3c5 
+Sep 30 08:35:37.853 HYPERVISOR: exec_cmd: vm get_status RC 
+Sep 30 08:35:48.003 HYPERVISOR: exec_cmd: nio create_udp udp-0056eda0-e380-4a43-8144-919f57adf853 10014 127.0.0.1 10015 
+Sep 30 08:35:48.010 HYPERVISOR: exec_cmd: vm slot_add_nio_binding RC 0 0 udp-0056eda0-e380-4a43-8144-919f57adf853 
+Sep 30 08:35:48.011 HYPERVISOR: exec_cmd: vm get_status RC 
+Sep 30 08:38:32.577 HYPERVISOR: exec_cmd: vm set_ios RC C:/Users/Areli Guevara/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.image 
+Sep 30 08:38:44.891 HYPERVISOR: exec_cmd: vm set_ios RC C:/Users/Areli Guevara/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.image 
+Sep 30 08:45:04.686 HYPERVISOR: exec_cmd: vm set_ios RC C:/Users/Areli Guevara/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.image 
+Sep 30 08:45:06.131 HYPERVISOR: exec_cmd: vm set_ios RC C:/Users/Areli Guevara/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.image 
+Sep 30 08:45:14.727 HYPERVISOR: exec_cmd: vm set_ios RC C:/Users/Areli Guevara/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.image 
+Sep 30 08:45:15.726 HYPERVISOR: exec_cmd: vm set_ios RC C:/Users/Areli Guevara/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.image 
+Sep 30 08:47:05.902 HYPERVISOR: exec_cmd: nio create_udp udp-c2c1f545-4f33-4af1-94e2-754221b992f1 10050 127.0.0.1 10051 
+Sep 30 08:47:05.933 HYPERVISOR: exec_cmd: vm slot_add_nio_binding RC 2 0 udp-c2c1f545-4f33-4af1-94e2-754221b992f1 
+Sep 30 08:47:05.936 HYPERVISOR: exec_cmd: vm get_status RC 
+Sep 30 08:48:42.502 HYPERVISOR: exec_cmd: vm set_ghost_status RC 2 
+Sep 30 08:48:42.503 HYPERVISOR: exec_cmd: vm set_ghost_file RC C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\enrutamientoDinamico\project-files\dynamips\c7200-a3jk9s-mz.124-25g.image-512.ghost 
+Sep 30 08:48:42.504 HYPERVISOR: exec_cmd: vm get_status RC 
+Sep 30 08:48:42.505 HYPERVISOR: exec_cmd: vm set_config RC configs\i3_startup-config.cfg 
+Sep 30 08:48:42.505 HYPERVISOR: exec_cmd: vm start RC 
+Sep 30 08:49:12.773 HYPERVISOR: exec_cmd: vm extract_config RC 
+Sep 30 08:57:33.837 HYPERVISOR: exec_cmd: vm set_ios RC C:/Users/Areli Guevara/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.image 
+Sep 30 08:57:38.424 HYPERVISOR: exec_cmd: vm set_ios RC C:/Users/Areli Guevara/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.image 

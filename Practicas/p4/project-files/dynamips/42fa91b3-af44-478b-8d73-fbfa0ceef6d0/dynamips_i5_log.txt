@@ -1,0 +1,46 @@
+Oct 12 15:47:30.429 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Oct 12 15:47:30.430 HYPERVISOR: Started on IP = localhost, TCP port = 52316.
+Oct 12 15:47:30.908 HYPERVISOR: exec_cmd: hypervisor version 
+Oct 12 15:47:30.910 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\Practicas\p4\project-files\dynamips 
+Oct 12 15:47:30.910 GENERAL: working_dir=C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\Practicas\p4\project-files\dynamips
+Oct 12 15:47:30.913 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\Practicas\p4\project-files\dynamips\42fa91b3-af44-478b-8d73-fbfa0ceef6d0 
+Oct 12 15:47:30.914 GENERAL: working_dir=C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\Practicas\p4\project-files\dynamips\42fa91b3-af44-478b-8d73-fbfa0ceef6d0
+Oct 12 15:47:30.914 HYPERVISOR: exec_cmd: vm create R5 5 c7200 
+Oct 12 15:47:30.915 VM: VM R5 created.
+Oct 12 15:47:30.916 HYPERVISOR: exec_cmd: vm set_con_tcp_port R5 5004 
+Oct 12 15:47:30.916 HYPERVISOR: exec_cmd: c7200 get_mac_addr R5 
+Oct 12 15:47:30.916 HYPERVISOR: exec_cmd: vm get_status R5 
+Oct 12 15:47:30.916 HYPERVISOR: exec_cmd: vm slot_add_binding R5 0 0 C7200-IO-FE 
+Oct 12 15:47:30.916 HYPERVISOR: exec_cmd: vm set_disk0 R5 0 
+Oct 12 15:47:30.918 HYPERVISOR: exec_cmd: vm set_exec_area R5 64 
+Oct 12 15:47:30.919 HYPERVISOR: exec_cmd: vm get_status R5 
+Oct 12 15:47:30.919 HYPERVISOR: exec_cmd: vm set_idle_pc R5 0x608927c0 
+Oct 12 15:47:30.921 HYPERVISOR: exec_cmd: vm set_ios R5 C:/Users/Areli Guevara/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.image 
+Oct 12 15:47:30.922 HYPERVISOR: exec_cmd: c7200 set_mac_addr R5 ca05.0504.0000 
+Oct 12 15:47:30.923 HYPERVISOR: exec_cmd: vm set_nvram R5 512 
+Oct 12 15:47:30.923 HYPERVISOR: exec_cmd: vm set_ram R5 512 
+Oct 12 15:47:30.925 HYPERVISOR: exec_cmd: vm get_status R5 
+Oct 12 15:47:30.925 HYPERVISOR: exec_cmd: vm slot_remove_binding R5 0 0 
+Oct 12 15:47:30.926 HYPERVISOR: exec_cmd: vm get_status R5 
+Oct 12 15:47:30.926 HYPERVISOR: exec_cmd: vm slot_add_binding R5 0 0 C7200-IO-GE-E 
+Oct 12 15:47:30.927 HYPERVISOR: exec_cmd: vm get_status R5 
+Oct 12 15:47:30.928 HYPERVISOR: exec_cmd: vm slot_add_binding R5 1 0 PA-GE 
+Oct 12 15:47:30.929 HYPERVISOR: exec_cmd: vm get_status R5 
+Oct 12 15:47:30.929 HYPERVISOR: exec_cmd: vm slot_add_binding R5 2 0 PA-GE 
+Oct 12 15:47:30.930 HYPERVISOR: exec_cmd: vm get_status R5 
+Oct 12 15:47:30.930 HYPERVISOR: exec_cmd: vm slot_add_binding R5 3 0 PA-GE 
+Oct 12 15:47:30.932 HYPERVISOR: exec_cmd: vm get_status R5 
+Oct 12 15:47:30.932 HYPERVISOR: exec_cmd: vm slot_add_binding R5 4 0 PA-GE 
+Oct 12 15:47:30.933 HYPERVISOR: exec_cmd: vm get_status R5 
+Oct 12 15:47:30.933 HYPERVISOR: exec_cmd: vm slot_add_binding R5 5 0 PA-GE 
+Oct 12 15:47:30.934 HYPERVISOR: exec_cmd: vm get_status R5 
+Oct 12 15:47:30.935 HYPERVISOR: exec_cmd: vm slot_add_binding R5 6 0 PA-8E 
+Oct 12 15:47:41.943 HYPERVISOR: exec_cmd: nio create_udp udp-cceab3bc-d463-425d-a570-10907d9e1f0b 10038 127.0.0.1 10039 
+Oct 12 15:47:42.232 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R5 0 0 udp-cceab3bc-d463-425d-a570-10907d9e1f0b 
+Oct 12 15:47:42.232 HYPERVISOR: exec_cmd: vm get_status R5 
+Oct 12 15:47:42.377 HYPERVISOR: exec_cmd: nio create_udp udp-4e745ab5-1cc4-48bc-8efa-9900ba37c946 10044 127.0.0.1 10045 
+Oct 12 15:47:42.391 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R5 2 0 udp-4e745ab5-1cc4-48bc-8efa-9900ba37c946 
+Oct 12 15:47:42.392 HYPERVISOR: exec_cmd: vm get_status R5 
+Oct 12 15:47:42.469 HYPERVISOR: exec_cmd: nio create_udp udp-1f6f1bcf-f972-47a6-b9d8-9d631014a377 10050 127.0.0.1 10051 
+Oct 12 15:47:42.476 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R5 1 0 udp-1f6f1bcf-f972-47a6-b9d8-9d631014a377 
+Oct 12 15:47:42.476 HYPERVISOR: exec_cmd: vm get_status R5 

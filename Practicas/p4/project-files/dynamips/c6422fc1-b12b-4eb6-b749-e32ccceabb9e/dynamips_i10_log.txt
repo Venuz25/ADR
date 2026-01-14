@@ -1,0 +1,46 @@
+Oct 12 15:47:33.379 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Oct 12 15:47:33.379 HYPERVISOR: Started on IP = localhost, TCP port = 52331.
+Oct 12 15:47:33.849 HYPERVISOR: exec_cmd: hypervisor version 
+Oct 12 15:47:33.850 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\Practicas\p4\project-files\dynamips 
+Oct 12 15:47:33.850 GENERAL: working_dir=C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\Practicas\p4\project-files\dynamips
+Oct 12 15:47:33.853 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\Practicas\p4\project-files\dynamips\c6422fc1-b12b-4eb6-b749-e32ccceabb9e 
+Oct 12 15:47:33.854 GENERAL: working_dir=C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\Practicas\p4\project-files\dynamips\c6422fc1-b12b-4eb6-b749-e32ccceabb9e
+Oct 12 15:47:33.854 HYPERVISOR: exec_cmd: vm create R10 10 c7200 
+Oct 12 15:47:33.856 VM: VM R10 created.
+Oct 12 15:47:33.857 HYPERVISOR: exec_cmd: vm set_con_tcp_port R10 5009 
+Oct 12 15:47:33.857 HYPERVISOR: exec_cmd: c7200 get_mac_addr R10 
+Oct 12 15:47:33.857 HYPERVISOR: exec_cmd: vm get_status R10 
+Oct 12 15:47:33.858 HYPERVISOR: exec_cmd: vm slot_add_binding R10 0 0 C7200-IO-FE 
+Oct 12 15:47:33.859 HYPERVISOR: exec_cmd: vm set_disk0 R10 0 
+Oct 12 15:47:33.859 HYPERVISOR: exec_cmd: vm set_exec_area R10 64 
+Oct 12 15:47:33.860 HYPERVISOR: exec_cmd: vm get_status R10 
+Oct 12 15:47:33.860 HYPERVISOR: exec_cmd: vm set_idle_pc R10 0x608927c0 
+Oct 12 15:47:33.862 HYPERVISOR: exec_cmd: vm set_ios R10 C:/Users/Areli Guevara/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.image 
+Oct 12 15:47:33.863 HYPERVISOR: exec_cmd: c7200 set_mac_addr R10 ca0a.4ae0.0000 
+Oct 12 15:47:33.863 HYPERVISOR: exec_cmd: vm set_nvram R10 512 
+Oct 12 15:47:33.864 HYPERVISOR: exec_cmd: vm set_ram R10 512 
+Oct 12 15:47:33.865 HYPERVISOR: exec_cmd: vm get_status R10 
+Oct 12 15:47:33.865 HYPERVISOR: exec_cmd: vm slot_remove_binding R10 0 0 
+Oct 12 15:47:33.865 HYPERVISOR: exec_cmd: vm get_status R10 
+Oct 12 15:47:33.866 HYPERVISOR: exec_cmd: vm slot_add_binding R10 0 0 C7200-IO-GE-E 
+Oct 12 15:47:33.866 HYPERVISOR: exec_cmd: vm get_status R10 
+Oct 12 15:47:33.867 HYPERVISOR: exec_cmd: vm slot_add_binding R10 1 0 PA-GE 
+Oct 12 15:47:33.867 HYPERVISOR: exec_cmd: vm get_status R10 
+Oct 12 15:47:33.867 HYPERVISOR: exec_cmd: vm slot_add_binding R10 2 0 PA-GE 
+Oct 12 15:47:33.868 HYPERVISOR: exec_cmd: vm get_status R10 
+Oct 12 15:47:33.868 HYPERVISOR: exec_cmd: vm slot_add_binding R10 3 0 PA-GE 
+Oct 12 15:47:33.869 HYPERVISOR: exec_cmd: vm get_status R10 
+Oct 12 15:47:33.869 HYPERVISOR: exec_cmd: vm slot_add_binding R10 4 0 PA-GE 
+Oct 12 15:47:33.870 HYPERVISOR: exec_cmd: vm get_status R10 
+Oct 12 15:47:33.870 HYPERVISOR: exec_cmd: vm slot_add_binding R10 5 0 PA-GE 
+Oct 12 15:47:33.870 HYPERVISOR: exec_cmd: vm get_status R10 
+Oct 12 15:47:33.870 HYPERVISOR: exec_cmd: vm slot_add_binding R10 6 0 PA-8E 
+Oct 12 15:47:42.866 HYPERVISOR: exec_cmd: nio create_udp udp-dc03abfe-7438-4707-ab4f-ca1fa907e574 10058 127.0.0.1 10059 
+Oct 12 15:47:43.132 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R10 0 0 udp-dc03abfe-7438-4707-ab4f-ca1fa907e574 
+Oct 12 15:47:43.133 HYPERVISOR: exec_cmd: vm get_status R10 
+Oct 12 15:47:43.212 HYPERVISOR: exec_cmd: nio create_udp udp-4853f879-9940-47fa-bc21-95e5d62a0ddf 10062 127.0.0.1 10063 
+Oct 12 15:47:43.214 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R10 2 0 udp-4853f879-9940-47fa-bc21-95e5d62a0ddf 
+Oct 12 15:47:43.215 HYPERVISOR: exec_cmd: vm get_status R10 
+Oct 12 15:47:44.276 HYPERVISOR: exec_cmd: nio create_udp udp-c52ef939-f74e-482e-9c44-36731037e2cd 10088 127.0.0.1 10089 
+Oct 12 15:47:44.286 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R10 1 0 udp-c52ef939-f74e-482e-9c44-36731037e2cd 
+Oct 12 15:47:44.286 HYPERVISOR: exec_cmd: vm get_status R10 

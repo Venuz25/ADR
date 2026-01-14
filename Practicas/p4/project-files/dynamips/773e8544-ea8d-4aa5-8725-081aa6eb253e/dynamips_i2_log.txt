@@ -1,0 +1,43 @@
+Oct 12 15:47:28.668 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Oct 12 15:47:28.669 HYPERVISOR: Started on IP = localhost, TCP port = 52304.
+Oct 12 15:47:29.140 HYPERVISOR: exec_cmd: hypervisor version 
+Oct 12 15:47:29.140 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\Practicas\p4\project-files\dynamips 
+Oct 12 15:47:29.141 GENERAL: working_dir=C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\Practicas\p4\project-files\dynamips
+Oct 12 15:47:29.144 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\Practicas\p4\project-files\dynamips\773e8544-ea8d-4aa5-8725-081aa6eb253e 
+Oct 12 15:47:29.144 GENERAL: working_dir=C:\Users\Areli Guevara\OneDrive - Instituto Politecnico Nacional\Documents\Escuela\Administracion de Servicios en Red\Practicas\p4\project-files\dynamips\773e8544-ea8d-4aa5-8725-081aa6eb253e
+Oct 12 15:47:29.144 HYPERVISOR: exec_cmd: vm create R2 2 c7200 
+Oct 12 15:47:29.146 VM: VM R2 created.
+Oct 12 15:47:29.148 HYPERVISOR: exec_cmd: vm set_con_tcp_port R2 5001 
+Oct 12 15:47:29.148 HYPERVISOR: exec_cmd: c7200 get_mac_addr R2 
+Oct 12 15:47:29.149 HYPERVISOR: exec_cmd: vm get_status R2 
+Oct 12 15:47:29.149 HYPERVISOR: exec_cmd: vm slot_add_binding R2 0 0 C7200-IO-FE 
+Oct 12 15:47:29.150 HYPERVISOR: exec_cmd: vm set_disk0 R2 0 
+Oct 12 15:47:29.150 HYPERVISOR: exec_cmd: vm set_exec_area R2 64 
+Oct 12 15:47:29.151 HYPERVISOR: exec_cmd: vm get_status R2 
+Oct 12 15:47:29.151 HYPERVISOR: exec_cmd: vm set_idle_pc R2 0x608927c0 
+Oct 12 15:47:29.152 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/Areli Guevara/GNS3/images/IOS/c7200-a3jk9s-mz.124-25g.image 
+Oct 12 15:47:29.153 HYPERVISOR: exec_cmd: c7200 set_mac_addr R2 ca02.3ac8.0000 
+Oct 12 15:47:29.153 HYPERVISOR: exec_cmd: vm set_nvram R2 512 
+Oct 12 15:47:29.154 HYPERVISOR: exec_cmd: vm set_ram R2 512 
+Oct 12 15:47:29.155 HYPERVISOR: exec_cmd: vm get_status R2 
+Oct 12 15:47:29.155 HYPERVISOR: exec_cmd: vm slot_remove_binding R2 0 0 
+Oct 12 15:47:29.155 HYPERVISOR: exec_cmd: vm get_status R2 
+Oct 12 15:47:29.155 HYPERVISOR: exec_cmd: vm slot_add_binding R2 0 0 C7200-IO-GE-E 
+Oct 12 15:47:29.156 HYPERVISOR: exec_cmd: vm get_status R2 
+Oct 12 15:47:29.156 HYPERVISOR: exec_cmd: vm slot_add_binding R2 1 0 PA-GE 
+Oct 12 15:47:29.157 HYPERVISOR: exec_cmd: vm get_status R2 
+Oct 12 15:47:29.157 HYPERVISOR: exec_cmd: vm slot_add_binding R2 2 0 PA-GE 
+Oct 12 15:47:29.158 HYPERVISOR: exec_cmd: vm get_status R2 
+Oct 12 15:47:29.175 HYPERVISOR: exec_cmd: vm slot_add_binding R2 3 0 PA-GE 
+Oct 12 15:47:29.176 HYPERVISOR: exec_cmd: vm get_status R2 
+Oct 12 15:47:29.176 HYPERVISOR: exec_cmd: vm slot_add_binding R2 4 0 PA-GE 
+Oct 12 15:47:29.176 HYPERVISOR: exec_cmd: vm get_status R2 
+Oct 12 15:47:29.176 HYPERVISOR: exec_cmd: vm slot_add_binding R2 5 0 PA-GE 
+Oct 12 15:47:29.177 HYPERVISOR: exec_cmd: vm get_status R2 
+Oct 12 15:47:29.177 HYPERVISOR: exec_cmd: vm slot_add_binding R2 6 0 PA-GE 
+Oct 12 15:47:36.470 HYPERVISOR: exec_cmd: nio create_udp udp-63afc958-a9f5-4158-b4e3-4cc7daca4e96 10002 127.0.0.1 10003 
+Oct 12 15:47:37.283 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 0 udp-63afc958-a9f5-4158-b4e3-4cc7daca4e96 
+Oct 12 15:47:37.285 HYPERVISOR: exec_cmd: vm get_status R2 
+Oct 12 15:47:44.250 HYPERVISOR: exec_cmd: nio create_udp udp-e1a87b33-31bc-4dcf-a901-c3ac567e68ce 10086 127.0.0.1 10087 
+Oct 12 15:47:44.267 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 1 0 udp-e1a87b33-31bc-4dcf-a901-c3ac567e68ce 
+Oct 12 15:47:44.269 HYPERVISOR: exec_cmd: vm get_status R2 
