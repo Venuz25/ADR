@@ -4,7 +4,7 @@
       <td style="border: none; vertical-align: middle;"><img src="https://www.escom.ipn.mx/x/ee2021/images/galeriaEE2021/escudo_ESCOM.png" width="200" alt="Logo"></td>
       <td style="border: none; vertical-align: middle; text-align: left;">
         <h1>Administracion de Servicios en Red</h1>
-        <p>Prácticas y material de la materia de Administracion de Servicios en Red</p>
+        <p>Prácticas y material de la materia de Administracion de Servicios en Red.</p>
         <p><em>Prof. Marco Antonio Tenorio Marrón</em></p>
       </td>
     </tr>
