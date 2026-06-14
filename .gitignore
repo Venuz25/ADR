@@ -1,7 +1,0 @@
-*.mp4
-*.ghost
-*.image
-project-files/dynamips/
-project-files/vpcs/
-*.iso
-*.vmdk
